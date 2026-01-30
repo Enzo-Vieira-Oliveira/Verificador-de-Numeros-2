@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Número</title>
+</head>
+<body>
+    <h2>Verificador de Número</h2>
+    <input type="text" id="numero" placeholder="Digite um número aqui:">
+    <button id="verificar">Verificar</button>
+    <p id="resultado"></p>
+    </body>
+
+    <script>
+    const botao = document.getElementById('verificar')
+    const resultado = document.getElementById('resultado')
+
+    function verificarNumero() {
+        let numero = Number(document.getElementById('numero').value)
+        if(numero > 0){
+            resultado.textContent = 'Positivo'
+        }
+
+        else if(numero === 0){
+        resultado.textContent = 'Zero'
+        }
+
+        else{
+        resultado.textContent = 'Negativo'
+        }
+    }
+    
+    botao.addEventListener('click', verificarNumero)
+    </script>
+</html>
